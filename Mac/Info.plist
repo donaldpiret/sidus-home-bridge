@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIconFile</key><string>AppIcon.icns</string>
+<key>CFBundleExecutable</key><string>SidusHomeBridge</string>
+<key>CFBundleIdentifier</key><string>com.heftii.SidusHomeBridge</string>
+<key>CFBundleName</key><string>SidusHomeBridge</string>
+<key>CFBundleDisplayName</key><string>Sidus Home Bridge</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>0.2.2</string>
+<key>CFBundleVersion</key><string>4</string>
+<key>LSMinimumSystemVersion</key><string>13.0</string>
+<key>LSUIElement</key><true/>
+<key>NSBluetoothAlwaysUsageDescription</key><string>Connect to your Sidus lights to control brightness, power and colour from Apple Home.</string>
+<key>NSLocalNetworkUsageDescription</key><string>Advertise your lighting bridge to Apple Home and accept connections from your Home devices.</string>
+<key>NSBonjourServices</key><array><string>_hap._tcp</string></array>
+</dict></plist>

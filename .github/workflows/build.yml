@@ -1,0 +1,19 @@
+name: macOS
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Test and package
+        run: ./build.command
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SidusHomeBridge
+          path: build/SidusHomeBridge.zip
+          if-no-files-found: error

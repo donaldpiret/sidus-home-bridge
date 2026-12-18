@@ -1,0 +1,24 @@
+.build/
+.swiftpm/
+build/
+.DS_Store
+*.pklg
+*.keys.json
+pairing.json
+project.json
+counter.json
+*.app/
+*.zip
+.env
+.env.*
+*.pcap*
+*.log
+captures/
+bridge-state/
+*.p12
+*.mobileprovision
+*.pem
+xcuserdata/
+*.xcuserstate
+# Local configuration exports can have arbitrary names.
+*.json
